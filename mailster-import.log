@@ -1,0 +1,91 @@
+[2026-06-10 15:37:29] Datei erfolgreich hochgeladen. ID: import_6a2984b99fdbf7.39774883, Spalten: 6, Zeilen gesamt: 1091, Trennzeichen: ';', Zeichenkodierung: 'UTF-8'
+[2026-06-10 15:37:37] Import-Job initialisiert. ID: import_6a2984b99fdbf7.39774883, Duplikat-Regel: merge, Listen: 4
+[2026-06-10 15:37:37] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:37] Stapel verarbeitet. Offset: 0, Verarbeitet: 100, Neu: 0, Updates: 99, Übersprungen: 0, Fehler: 1
+[2026-06-10 15:37:37] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:37] Stapel verarbeitet. Offset: 100, Verarbeitet: 100, Neu: 1, Updates: 99, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:37:38] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:38] Stapel verarbeitet. Offset: 200, Verarbeitet: 100, Neu: 2, Updates: 95, Übersprungen: 0, Fehler: 3
+[2026-06-10 15:37:38] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:38] Stapel verarbeitet. Offset: 300, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:37:38] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:38] Stapel verarbeitet. Offset: 400, Verarbeitet: 100, Neu: 2, Updates: 98, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:37:38] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:38] Stapel verarbeitet. Offset: 500, Verarbeitet: 100, Neu: 1, Updates: 99, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:37:39] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:39] Stapel verarbeitet. Offset: 600, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:37:39] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:39] Stapel verarbeitet. Offset: 700, Verarbeitet: 100, Neu: 0, Updates: 98, Übersprungen: 0, Fehler: 2
+[2026-06-10 15:37:39] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:39] Stapel verarbeitet. Offset: 800, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:37:39] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:40] Stapel verarbeitet. Offset: 900, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:37:40] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:37:40] Stapel verarbeitet. Offset: 1000, Verarbeitet: 91, Neu: 1, Updates: 87, Übersprungen: 0, Fehler: 3
+[2026-06-10 15:37:40] Cleanup abgeschlossen für ID: import_6a2984b99fdbf7.39774883
+[2026-06-10 15:41:26] Datei erfolgreich hochgeladen. ID: import_6a2985a680b9d6.98822294, Spalten: 6, Zeilen gesamt: 1091, Trennzeichen: ';', Zeichenkodierung: 'UTF-8'
+[2026-06-10 15:41:33] Import-Job initialisiert. ID: import_6a2985a680b9d6.98822294, Duplikat-Regel: merge, Listen: 4
+[2026-06-10 15:41:33] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:33] Stapel verarbeitet. Offset: 0, Verarbeitet: 100, Neu: 0, Updates: 99, Übersprungen: 0, Fehler: 1
+[2026-06-10 15:41:33] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:33] Stapel verarbeitet. Offset: 100, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:41:33] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:33] Stapel verarbeitet. Offset: 200, Verarbeitet: 100, Neu: 0, Updates: 97, Übersprungen: 0, Fehler: 3
+[2026-06-10 15:41:33] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:33] Stapel verarbeitet. Offset: 300, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:41:33] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:34] Stapel verarbeitet. Offset: 400, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:41:34] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:34] Stapel verarbeitet. Offset: 500, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:41:34] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:34] Stapel verarbeitet. Offset: 600, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:41:34] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:34] Stapel verarbeitet. Offset: 700, Verarbeitet: 100, Neu: 1, Updates: 98, Übersprungen: 0, Fehler: 1
+[2026-06-10 15:41:34] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:34] Stapel verarbeitet. Offset: 800, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:41:34] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:34] Stapel verarbeitet. Offset: 900, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:41:34] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:41:34] Stapel verarbeitet. Offset: 1000, Verarbeitet: 91, Neu: 1, Updates: 88, Übersprungen: 0, Fehler: 2
+[2026-06-10 15:41:35] Cleanup abgeschlossen für ID: import_6a2985a680b9d6.98822294
+[2026-06-10 15:41:59] Datei erfolgreich hochgeladen. ID: import_6a2985c7d0b212.47862580, Spalten: 6, Zeilen gesamt: 1093, Trennzeichen: ';', Zeichenkodierung: 'UTF-8'
+[2026-06-10 15:42:07] Import-Job initialisiert. ID: import_6a2985c7d0b212.47862580, Duplikat-Regel: merge, Listen: 4
+[2026-06-10 15:42:07] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:42:07] Ausnahme während der Stapelverarbeitung (Offset: 0): MailsterSubscribers::add_custom_field(): Argument #3 ($value) must be of type string, null given, called in /Users/fabianwolf/SynologyDrive/Kunden/wibug/2019/website/src/wp-content/plugins/mailster/classes/subscribers.class.php on line 1169 in Datei /Users/fabianwolf/SynologyDrive/Kunden/wibug/2019/website/src/wp-content/plugins/mailster/classes/subscribers.class.php Zeile 1461
+#0 /Users/fabianwolf/SynologyDrive/Kunden/wibug/2019/website/src/wp-content/plugins/mailster/classes/subscribers.class.php(1169): MailsterSubscribers->add_custom_field(52, 'lastname', NULL)
+#1 /Users/fabianwolf/SynologyDrive/Kunden/wibug/2019/website/src/wp-content/plugins/mailster-import/mailster-import.php(555): MailsterSubscribers->update(Array, true, true)
+#2 /Users/fabianwolf/SynologyDrive/Kunden/wibug/2019/website/src/wp-includes/class-wp-hook.php(324): MailsterCustomImportPlugin->ajax_handle_batch('')
+#3 /Users/fabianwolf/SynologyDrive/Kunden/wibug/2019/website/src/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters('', Array)
+#4 /Users/fabianwolf/SynologyDrive/Kunden/wibug/2019/website/src/wp-includes/plugin.php(517): WP_Hook->do_action(Array)
+#5 /Users/fabianwolf/SynologyDrive/Kunden/wibug/2019/website/src/wp-admin/admin-ajax.php(192): do_action('wp_ajax_mailste...')
+#6 /Users/fabianwolf/.composer/vendor/laravel/valet/server.php(110): require('/Users/fabianwo...')
+#7 {main}
+[2026-06-10 15:42:07] Cleanup abgeschlossen für ID: import_6a2985c7d0b212.47862580
+[2026-06-10 15:43:06] Datei erfolgreich hochgeladen. ID: import_6a29860ac1c5a2.01153437, Spalten: 6, Zeilen gesamt: 1093, Trennzeichen: ';', Zeichenkodierung: 'UTF-8'
+[2026-06-10 15:43:18] Datei erfolgreich hochgeladen. ID: import_6a298616c9a078.68520425, Spalten: 6, Zeilen gesamt: 1093, Trennzeichen: ';', Zeichenkodierung: 'UTF-8'
+[2026-06-10 15:43:23] Import-Job initialisiert. ID: import_6a298616c9a078.68520425, Duplikat-Regel: merge, Listen: 4
+[2026-06-10 15:43:23] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:23] Stapel verarbeitet. Offset: 0, Verarbeitet: 100, Neu: 1, Updates: 98, Übersprungen: 0, Fehler: 1
+[2026-06-10 15:43:23] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:24] Stapel verarbeitet. Offset: 100, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:43:24] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:24] Stapel verarbeitet. Offset: 200, Verarbeitet: 100, Neu: 0, Updates: 97, Übersprungen: 0, Fehler: 3
+[2026-06-10 15:43:24] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:24] Stapel verarbeitet. Offset: 300, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:43:24] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:24] Stapel verarbeitet. Offset: 400, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:43:24] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:24] Stapel verarbeitet. Offset: 500, Verarbeitet: 100, Neu: 0, Updates: 100, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:43:24] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:24] Stapel verarbeitet. Offset: 600, Verarbeitet: 100, Neu: 0, Updates: 99, Übersprungen: 0, Fehler: 1
+[2026-06-10 15:43:25] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:25] Stapel verarbeitet. Offset: 700, Verarbeitet: 100, Neu: 0, Updates: 98, Übersprungen: 0, Fehler: 2
+[2026-06-10 15:43:25] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:25] Stapel verarbeitet. Offset: 800, Verarbeitet: 100, Neu: 0, Updates: 99, Übersprungen: 0, Fehler: 1
+[2026-06-10 15:43:25] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:25] Stapel verarbeitet. Offset: 900, Verarbeitet: 100, Neu: 1, Updates: 99, Übersprungen: 0, Fehler: 0
+[2026-06-10 15:43:25] Automatische Trennzeichen-Erkennung für Stapel: ';'
+[2026-06-10 15:43:25] Stapel verarbeitet. Offset: 1000, Verarbeitet: 93, Neu: 0, Updates: 90, Übersprungen: 0, Fehler: 3
+[2026-06-10 15:43:25] Cleanup abgeschlossen für ID: import_6a298616c9a078.68520425
+[2026-06-10 19:31:27] Datei erfolgreich hochgeladen. ID: import_6a29bb8f409e44.99859213, Spalten: 6, Zeilen gesamt: 1091, Trennzeichen: ';', Zeichenkodierung: 'UTF-8'
+[2026-06-10 19:31:48] Datei erfolgreich hochgeladen. ID: import_6a29bba4609ad7.95208147, Spalten: 6, Zeilen gesamt: 1091, Trennzeichen: ';', Zeichenkodierung: 'UTF-8'
